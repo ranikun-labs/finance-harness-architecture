@@ -5,7 +5,8 @@
     {
       "id": "ADR-001",
       "type": "adr",
-      "status": null,
+      "status": "accepted",
+      "status_raw": "Accepted",
       "owner": null,
       "supersedes": [],
       "superseded_by": [],
@@ -15,7 +16,8 @@
     {
       "id": "ADR-002",
       "type": "adr",
-      "status": null,
+      "status": "accepted",
+      "status_raw": "Accepted",
       "owner": null,
       "supersedes": [],
       "superseded_by": [],
@@ -25,7 +27,8 @@
     {
       "id": "ADR-003",
       "type": "adr",
-      "status": null,
+      "status": "accepted",
+      "status_raw": "Accepted",
       "owner": null,
       "supersedes": [],
       "superseded_by": [],
@@ -35,7 +38,8 @@
     {
       "id": "ADR-004",
       "type": "adr",
-      "status": null,
+      "status": "accepted",
+      "status_raw": "Accepted",
       "owner": null,
       "supersedes": [],
       "superseded_by": [],
