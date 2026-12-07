@@ -1,0 +1,56 @@
+{
+  "schema_version": 1,
+  "source": "frontmatter id (id|adr_id|decision_id|document_id) + record-folder filenames (adr/, decisions/, history/, decision-log.md)",
+  "documents": [
+    {
+      "id": "ADR-001",
+      "type": "adr",
+      "status": null,
+      "owner": null,
+      "supersedes": [],
+      "superseded_by": [],
+      "path": "adr/ADR-001-journal-lifecycle.md",
+      "id_source": "filename"
+    },
+    {
+      "id": "ADR-002",
+      "type": "adr",
+      "status": null,
+      "owner": null,
+      "supersedes": [],
+      "superseded_by": [],
+      "path": "adr/ADR-002-shared-identity-consumer-boundary.md",
+      "id_source": "filename"
+    },
+    {
+      "id": "ADR-003",
+      "type": "adr",
+      "status": null,
+      "owner": null,
+      "supersedes": [],
+      "superseded_by": [],
+      "path": "adr/ADR-003-review-engine-ai-runtime-boundary.md",
+      "id_source": "filename"
+    },
+    {
+      "id": "ADR-004",
+      "type": "adr",
+      "status": null,
+      "owner": null,
+      "supersedes": [],
+      "superseded_by": [],
+      "path": "adr/ADR-004-production-activation-gates.md",
+      "id_source": "filename"
+    },
+    {
+      "id": "decision-log",
+      "type": "decision",
+      "status": null,
+      "owner": null,
+      "supersedes": [],
+      "superseded_by": [],
+      "path": "decision-log.md",
+      "id_source": "filename"
+    }
+  ]
+}

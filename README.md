@@ -1,3 +1,5 @@
+이 레포는 Finance Harness 아키텍처의 정본 spec이다.
+
 # Finance Harness Architecture
 
 Finance Harness Architecture is the canonical repository for Finance-specific
