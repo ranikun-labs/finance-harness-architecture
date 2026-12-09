@@ -174,3 +174,8 @@ in this PR.
 established by the initial canonicalization PR #1. This metadata
 reconciliation PR must not replace that value with its own merge SHA. Future
 ADRs retain `Pending until merge` until their own canonical merge.
+
+## Owner decisions
+
+- 2026-12-09 · Owner 결정: Finance 홈(/app) 최근 기록을 로그인 사용자에게는 본인 실데이터 최대 2건(서버 순서)으로 보여주고, Guest 예시 기록은 표시 전용, 인증 만료(401)는 기존 인증 필요 상태를 재사용한다 · 근거: https://github.com/ranikun-labs/finance-harness-docs/pull/28 (main 2b40297, service-policy/finance-ux-delta-auth-journal-handoff.md §6A) · RPL-455
+- 2026-12-09 · Owner 결정(F2-A, Owner가 Order 세션에 판단 위임 → Order가 A 선택): 사용 가능한 인증이 없는 빌드(참조 인증 비활성)에서는 홈의 인증 상태를 Guest로 취급해 예시 기록을 보이고 개인 조회를 하지 않는다 · 근거: https://github.com/ranikun-labs/finance-harness-fe/pull/99 (dev 09a5bad), 정본 반영 https://github.com/ranikun-labs/finance-harness-docs/pull/29 · RPL-455
