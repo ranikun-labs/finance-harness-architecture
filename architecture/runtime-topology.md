@@ -114,4 +114,4 @@ No value is selected here for:
 - [`harness-foundation-docs` ADR-0017](https://github.com/ranikun-labs/harness-foundation-docs/blob/69fceb267094756913f400f8b4045590bd0e8ac5/docs/adr/ADR-0017-shared-platform-gateway-identity-physicalization.md)
 - [`finance-harness-docs` core loop contract](https://github.com/ranikun-labs/finance-harness-docs/blob/5326977691b420f573a469c0bb7635de26fe2aba/04-backend-architecture/finance-core-loop-and-domain-contract.md)
 - [`finance-harness-docs` MVP build and verification plan](https://github.com/ranikun-labs/finance-harness-docs/blob/5326977691b420f573a469c0bb7635de26fe2aba/04-backend-architecture/finance-mvp-build-and-verification-plan.md)
-- [`finance-harness-be` reviewed main](https://github.com/ranikun-labs/finance-harness-be/commit/8b38a65650bca8e0d96dbb6a9f4b1a13f84400d5)
+- [`finance-harness-be` main 34be0ef](https://github.com/ranikun-labs/finance-harness-be/commit/34be0ef5fa558a33dd52d68f5be62c18ebf9433c)

@@ -100,6 +100,9 @@ interpret its value.
 ## Boundary and activation notes
 
 - The API is service-local. A final Gateway route is deferred.
+- The Journal read APIs (`GET /finance/journals`, `GET /finance/journals/{journalId}`)
+  are outside this create contract. They exist in BE `main` 34be0ef code;
+  production activation is not confirmed.
 - The FE adapter must treat only the canonical `201 Created` response as a
   successful create result and must not expose backend error details as domain
   truth.
