@@ -179,3 +179,7 @@ ADRs retain `Pending until merge` until their own canonical merge.
 
 - 2026-12-09 · Owner 결정: Finance 홈(/app) 최근 기록을 로그인 사용자에게는 본인 실데이터 최대 2건(서버 순서)으로 보여주고, Guest 예시 기록은 표시 전용, 인증 만료(401)는 기존 인증 필요 상태를 재사용한다 · 근거: https://github.com/ranikun-labs/finance-harness-docs/pull/28 (main 2b40297, service-policy/finance-ux-delta-auth-journal-handoff.md §6A) · RPL-455
 - 2026-12-09 · Owner 결정(F2-A, Owner가 Order 세션에 판단 위임 → Order가 A 선택): 사용 가능한 인증이 없는 빌드(참조 인증 비활성)에서는 홈의 인증 상태를 Guest로 취급해 예시 기록을 보이고 개인 조회를 하지 않는다 · 근거: https://github.com/ranikun-labs/finance-harness-fe/pull/99 (dev 09a5bad), 정본 반영 https://github.com/ranikun-labs/finance-harness-docs/pull/29 · RPL-455
+- 2026-12-22 · Owner 결정(A-1): Finance 저널은 삭제할 때 활성 목록 항목을 지우고 복구할 때 다시 만든다. 본문 변경과 한 트랜잭션으로 처리한다 · 근거: [RPL-607 코멘트 12412](https://ranikunlabs.atlassian.net/browse/RPL-607?focusedCommentId=12412) · RPL-607
+- 2026-12-22 · Owner 결정(A-2): Finance 삭제 목록은 `DEL#<삭제 시각>#<journalId>` 항목으로 만든다. GSI는 쓰지 않는다 · 근거: [RPL-607 코멘트 12412](https://ranikunlabs.atlassian.net/browse/RPL-607?focusedCommentId=12412) · RPL-607
+- 2026-12-22 · Owner 결정(A-3): Finance 회고는 본문·시간순 목록·중복 요청 기록을 별도 항목으로 두고 한 트랜잭션으로 쓴다 · 근거: [RPL-607 코멘트 12412](https://ranikunlabs.atlassian.net/browse/RPL-607?focusedCommentId=12412) · RPL-607
+- 2026-12-22 · 승인 범위(A-1~A-3 공통): 저장 방식에 한정한다. 데이터 이전·DB Apply·Cutover·기능 활성화·배포·인증 PR 병합 승인이 아니다. 실제 데이터 양은 UNKNOWN이다 · 근거: [RPL-607 코멘트 12412](https://ranikunlabs.atlassian.net/browse/RPL-607?focusedCommentId=12412) · RPL-607
